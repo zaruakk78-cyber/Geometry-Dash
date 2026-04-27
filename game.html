@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Geometry Dash — Игра</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body data-page="game">
+  <canvas id="c"></canvas>
+
+  <div class="hud">
+    <div class="pill" id="leftPill">Уровень <b id="lvl">1</b></div>
+    <div class="pill" style="gap:12px;">
+      <span id="pct">0%</span>
+      <div class="bar" aria-hidden="true"><div id="barFill"></div></div>
+      <span style="color:rgba(231,238,255,.72)">R — рестарт</span>
+    </div>
+  </div>
+
+  <div class="overlay" id="overlay">
+    <div class="card">
+      <h1 id="ovTitle">Пауза</h1>
+      <p id="ovText">Нажми продолжить.</p>
+      <div class="row">
+        <button id="resumeBtn">Продолжить</button>
+        <button class="secondary" id="restartBtn">Рестарт</button>
+        <button class="secondary" id="menuBtn">В меню</button>
+      </div>
+      <div class="row" style="margin-top:12px;">
+        <span class="kbd">Space</span>
+        <span class="kbd">Клик/тап</span>
+        <span class="kbd">R</span>
+        <span class="kbd">Esc</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

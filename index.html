@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Geometry Dash — Меню</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="script.js" defer></script>
+</head>
+<body data-page="menu">
+  <div class="topBrand" aria-hidden="true">
+    <span class="topBrandText">Geometry Dash - Азат</span>
+  </div>
+  <div class="shell">
+    <header>
+      <div class="title">
+        <h1>Geometry Dash (браузерная версия)</h1>
+        <p>Выбери уровень и нажми «Играть». Управление: <span class="kbd">Space</span> / клик / тап.</p>
+      </div>
+      <div class="chip" id="statusChip">Выбран уровень: <b id="lvlLabel" style="color:rgba(231,238,255,.95)">1</b></div>
+    </header>
+
+    <div class="grid">
+      <section class="panel">
+        <div class="hd">
+          <h2>Уровни</h2>
+          <span class="badge" id="bestBadge">Лучшее: —</span>
+        </div>
+        <div class="bd">
+          <div class="levels" id="levels"></div>
+        </div>
+      </section>
+
+      <aside class="panel">
+        <div class="hd">
+          <h2>Старт</h2>
+          <span class="badge" id="diffBadge">Сложность: Easy</span>
+        </div>
+        <div class="bd">
+          <div class="actions">
+            <button class="btn" id="playBtn">Играть</button>
+            <button class="btn secondary" id="randomBtn">Рандом</button>
+            <button class="btn secondary" id="resetBtn">Сбросить рекорды</button>
+            <p class="note">
+              В игре: <span class="kbd">R</span> — рестарт, <span class="kbd">Esc</span> — назад в меню.
+            </p>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <div>Файлы: <code>index.html</code> + <code>game.html</code></div>
+      <div>Локально запускается просто открытием файла в браузере.</div>
+    </footer>
+  </div>
+</body>
+</html>
